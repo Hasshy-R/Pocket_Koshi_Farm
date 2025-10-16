@@ -1,2 +1,2 @@
-# Pocket_Koshi_Farm
+# Pocket_Kosi_Farm
 スマホに搭載されているセンサを活用した、新感覚特産品育成ゲーム
